@@ -13,9 +13,9 @@ A Machine Learning project to predict loan default using borrower details, finan
 Python, Pandas, NumPy, Scikit-learn, Machine Learning and Explainable AI.
 
 ## Project Structure
-- Dataset/
-- Notebook/
-- Documentation/
+- Dataset – Dataset file
+- Notebook – Python inspection notebook
+- Documentation – Project documentation
 
 ## Progress
 Week 01 – Dataset collection, documentation and Python inspection completed.
